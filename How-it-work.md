@@ -13,5 +13,3 @@ Strongly not recommended use this action if background service is up.
 * /api/SCM/SSHGen SSH generate new keypair – generate new ssh keypair to %HOME%\.ssh folder.
 * /api/SCM/LoadSSHKeys Load and copy id_rsa and id_rsa.pub from cfg directory to ./ssh/ Existing files replaced.
 
-Now application gets and stores – stored procedures(folder P) and functions(folder FN), grants into one file and descriptions of all objects into one file.
-After release 1.2 application additionally stores to files tables ddls with permission grants.
