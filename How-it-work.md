@@ -4,7 +4,7 @@ Background worker periodically(see Timeout parameter) polls you database and sto
 Swagger UI is a small and simply interface for manage this application. SCM controller has several actions:
 * /api/SCM/GitExec - Execute git command. Has only one parameter – command. Type command and get result. All commands execute on Project folder. For example git status – type status.
 Strongly not recommended use this action if background service is up.
-* /api/SCM/Init GetFull Reload all watching objects from database and reinit repository.
+* /api/SCM/Init GetFull Reload all watching objects from database and reinit repository.(Only in 1.X version)
 * /api/SCM/Stop Stop service – stop background worker.
 * /api/SCM/Start Start service – start background worker.
 * /api/SCM/IsUp Get bgworker status – return true if UP.
